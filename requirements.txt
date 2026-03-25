@@ -1,0 +1,18 @@
+flask==3.0.0
+twilio==8.11.0
+google-generativeai==0.3.2
+gspread==5.12.4
+google-auth==2.25.2
+google-auth-oauthlib==1.2.0
+google-auth-httplib2==0.2.0
+python-dotenv==1.0.0
+werkzeug==3.0.1
+
+# Phase 1: Security
+flask-limiter>=3.5.0
+
+# Phase 2: Stability
+tenacity>=8.2.0
+
+# Phase 3: Production
+gunicorn>=21.2.0
